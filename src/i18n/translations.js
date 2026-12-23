@@ -27,7 +27,7 @@ const translations = {
       stats: [
         { value: '3+', label: 'anos estudando dev' },
         { value: '8+', label: 'projetos entregues' },
-        { value: '2',  label: 'graduações concluídas' },
+        { value: '2',  label: 'formações concluídas' },
       ],
     },
     stack: {
@@ -70,7 +70,13 @@ const translations = {
       title: 'Experiência & Formação',
       items: [
         {
-          period: 'Jul 2026 – atual',
+          period: 'Out 2026 – atual',
+          title: 'Estagiário de Desenvolvimento Back-End',
+          org: 'Vockan',
+          desc: 'Desenvolvimento back-end em um ERP com Java e Spring Boot: regras de vendas, expedição e nota fiscal eletrônica, relatórios com JasperReports, filtros avançados e importação e exportação de cadastros.',
+        },
+        {
+          period: 'Jul 2026 – Out 2026',
           title: 'Analista de Suporte Técnico N1',
           org: 'Locaweb',
           desc: 'Suporte técnico a clientes da Locaweb, atuando na resolução de chamados, diagnóstico de problemas e orientação sobre produtos e serviços da plataforma.',
@@ -148,7 +154,7 @@ const translations = {
       stats: [
         { value: '3+', label: 'years studying dev' },
         { value: '8+', label: 'projects delivered' },
-        { value: '2',  label: 'degrees completed' },
+        { value: '2',  label: 'qualifications completed' },
       ],
     },
     stack: {
@@ -191,7 +197,13 @@ const translations = {
       title: 'Experience & Education',
       items: [
         {
-          period: 'Jul 2026 – present',
+          period: 'Oct 2026 – present',
+          title: 'Back-End Development Intern',
+          org: 'Vockan',
+          desc: 'Back-end development on an ERP with Java and Spring Boot: sales, shipping and electronic invoicing rules, JasperReports reports, advanced filters, and data import and export.',
+        },
+        {
+          period: 'Jul 2026 – Oct 2026',
           title: 'Technical Support Analyst N1',
           org: 'Locaweb',
           desc: 'Technical support to Locaweb clients, handling tickets, diagnosing issues and guiding users on platform products and services.',
